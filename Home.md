@@ -4,9 +4,9 @@
 
 ### 1. Data Abstraction 
 `Database` abstraction layer. If the current `DB` is `MySQL` and we want to change it to `Oracle`, then **we only need to change** the **config engine in settings.php**.
-The codebase is the same. All layers - (Database, Menu, Themes, Forms are stored in array form i.e. key-value pair) and are independent.
+The codebase is the same. All layers - (Database, Menu, Themes, Forms are stored in array form i.e. key-value pair) are independent.
 
-Due to this, the framework is scalable(able to be changed). The menu layer in Drupal itself has many functionalities.
+Due to this, the framework is scalable(ability to be changed). The menu layer in Drupal itself has many functionalities.
 
 Theme-based abstraction layer: CSS, JS, HTML are all kept separate.
 
