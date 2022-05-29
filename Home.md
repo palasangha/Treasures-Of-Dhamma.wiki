@@ -19,12 +19,12 @@ Each field of content is a new table in a particular database i.e. it creates tw
 
 ### 4. Multisite
 The codebase will be the same for all sites.
-* Create a new directory in sites/ as the URL name for the site. Eg: giri.vridhamma.org for DhammaGiri.
-* Add settings.php in each site folder and add a new DB name in the config engine.
+* Create a new directory in the `sites/` folder as the URL name for the site. _Eg: giri.vridhamma.org for DhammaGiri._
+* Add `settings.php` in each `sites` folder and add a new `DB` name in the **config engine**.
 * _Note: If you have say 100 sites and each site is pointing to a separate DB with the same codebase, then any update in drupal say will affect all 100 sites. Eg: Current Dana's site - handling 60 centers - has the same codebase with different sites folder._
 
 How to maintain multisite features for centers?
-Solution: Create a central site. The DB of this site is the central DB. The API Layer is also different.
+* Solution: Create a central site. The DB of this site is the central DB. The API Layer is also different.
 **Expose API from this site to all center's sites. Solved! API is powerful.**
 
 
